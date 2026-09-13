@@ -13,7 +13,7 @@ permalink: /
 
 # Antonio (Tony) C. Rodriguez
 
-I am a Data Sceintist on the Research team at [Waymo](https://waymo.com/). I was previously a full-time astrophysicist, working on understanding the extreme physics of binary stars. I am now an astrophysics enthusiast, and this research site contains my previous and current astrophysics work. I primarily use data-mining techniques, both classical and AI-based, to make new discoveries in the largest astronomical datasets ever collected.
+I am a Data Scientist on the Research team at [Waymo](https://waymo.com/). I was previously a full-time astrophysicist, working on understanding the extreme physics of binary stars. I am now an astrophysics enthusiast, and this research site contains my previous and current astrophysics work. I primarily use data-mining techniques, both classical and AI-based, to make new discoveries in the largest astronomical datasets ever collected.
 
 Most recently, I held a Future Faculty Leader (FFL) Prize Fellowship at [Harvard University](https://www.harvard.edu/) in the [Center for Astrophysics](https://cfa.harvard.edu/), Harvard & Smithsonian (2025-2026). There, I was affiliated with the [NSF Institute for Artificial Intelligence and Fundamental Interactions (IAIFI)](https://iaifi.org/) as well as the [Insitute for Theory and Computation](https://itc.cfa.harvard.edu/).
 
