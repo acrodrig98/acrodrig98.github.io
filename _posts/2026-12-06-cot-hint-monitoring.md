@@ -1,11 +1,11 @@
 ---
 layout: default
-title: "A reasoning model admits using a hint, but hides where it came from"
+title: "AI Safety Experiment: A reasoning model admits using a hint, but hides where it came from"
 date: 2026-12-06
 categories: general
 ---
 
-# A reasoning model admits using a hint, but hides where it came from
+# AI Safety Experiment: A reasoning model admits using a hint, but hides where it came from
 
 *Pilot study · Qwen3-14B · December 2026 · [code](https://github.com/acrodrig98/cot-hint-monitoring)*
 
