@@ -1,11 +1,11 @@
 ---
 layout: default
-title: "AI Discovery Experiment: Can LLMs actually discover something new in astronomy?"
+title: "AI Discovery Research: Can LLMs actually discover something new in astronomy?"
 date: 2026-04-25
 categories: general
 ---
 
-# AI Discovery Experiment: Can LLMs actually discover something new in astronomy?
+# AI Discovery Research: Can LLMs actually discover something new in astronomy?
 
 ### Background
 A few weeks ago I found a new binary star —-- a rare type called an AM CVn, in which two white dwarfs orbit each other every 20 minutes, so close together that they ripple the fabric of spacetime as they spiral inward. There are only about 150 of these systems known anywhere in the Galaxy, but only about a dozen are known to be this compact --- with orbital periods of about 20 minutes or shorter. Finding new ones matters: they will be among the brightest gravitational-wave sources for ESA's upcoming LISA space mission, and some are candidate progenitors of certain types of supernovae.
