@@ -1,11 +1,11 @@
 ---
 layout: default
-title: "AI Research Experiment: Humans bend, LLMs snap: how people and language models read through typos"
+title: "AI Language Research: Humans bend, LLMs snap: how people and language models read through typos"
 date: 2026-09-07
 categories: general
 ---
 
-# AI Research Experiment: Humans bend, LLMs snap: how people and language models read through typos
+# AI Language Research: Humans bend, LLMs snap: how people and language models read through typos
 
 *Paper · five LLMs + 16 people · [OpenReview](https://openreview.net/forum?id=wqhTdA4m3J) · [code and data](https://github.com/acrodrig98/llm-spelling)*
 
