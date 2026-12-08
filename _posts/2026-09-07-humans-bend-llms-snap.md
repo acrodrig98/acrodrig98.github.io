@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "AI Research Experiment: Humans bend, LLMs snap: how people and language models read through typos"
-date: 2026-12-07
+date: 2026-09-07
 categories: general
 ---
 
